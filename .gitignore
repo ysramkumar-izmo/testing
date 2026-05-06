@@ -3,3 +3,41 @@
 
 # Ada Library Information
 *.ali
+
+
+# Auto-added by izmo-vibe — noise dirs & secret files
+node_modules/
+.pnpm/
+.yarn/
+bower_components/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+target/
+.gradle/
+vendor/
+coverage/
+.nyc_output/
+.terraform/
+.env
+.env.*
+!.env.example
+!.env.sample
+.idea/
+.vscode/
+.cache/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+go.sum
